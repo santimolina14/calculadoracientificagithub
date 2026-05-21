@@ -1,0 +1,220 @@
+GraphicsWindow.Height = 650
+GraphicsWindow.Width = 380
+GraphicsWindow.BackgroundColor = "blue" 
+GraphicsWindow.CanResize = "False"
+
+GraphicsWindow.BrushColor = "Red"
+GraphicsWindow.DrawText(45, 15, "CASIO")
+GraphicsWindow.DrawText(45, 40, "fx-85WA")
+
+
+GraphicsWindow.BrushColor= "Gold"
+GraphicsWindow.FillRectangle(45, 80, 290, 80)
+GraphicsWindow.BrushColor = "Black"
+caja = Controls.AddTextBox(55, 115)
+Controls.SetSize(caja, 270, 35)
+
+
+GraphicsWindow.FontSize = 10
+shift = Controls.AddButton("SHIFT", 45, 180)
+alpha = Controls.AddButton("ALPHA", 95, 180)
+
+replay = Controls.AddButton("REPLAY", 155, 180)
+Controls.SetSize(replay, 70, 35)
+
+mode = Controls.AddButton("MODE", 240, 180)
+on = Controls.AddButton("ON", 290, 180)
+
+x_one = Controls.AddButton("x⁻¹", 45, 230)
+nCr = Controls.AddButton("nCr", 95, 230)
+pol = Controls.AddButton("Pol(", 145, 230)
+raiz3 = Controls.AddButton("³√", 195, 230)
+x3 = Controls.AddButton("x³", 245, 230)
+xy = Controls.AddButton("xʸ", 295, 230)
+
+ENG = Controls.AddButton("ENG", 45, 270)
+ab_c = Controls.AddButton("a b/c", 95, 270)
+x2 = Controls.AddButton("x²", 145, 270)
+raiz = Controls.AddButton("√", 195, 270)
+log = Controls.AddButton("log", 245, 270)
+ln= Controls.AddButton("ln", 295, 270)
+
+menos_btn = Controls.AddButton("-", 45, 310)
+grados = Controls.AddButton("°", 95, 310)
+hyp = Controls.AddButton("hyp", 145, 310)
+sin = Controls.AddButton("sin", 195, 310)
+cos = Controls.AddButton("cos", 245, 310)
+tan = Controls.AddButton("tan", 295, 310)
+
+sto = Controls.AddButton("STO", 45, 350)
+rcl = Controls.AddButton("RCL", 95, 350)
+paréntesisI = Controls.AddButton("(", 145, 350)
+paréntesisD = Controls.AddButton(")", 195, 350)
+coma = Controls.AddButton(",", 245, 350)
+mmas = Controls.AddButton("M+", 295, 350)
+
+siete = Controls.AddButton("7", 45, 400)
+ocho = Controls.AddButton("8", 105, 400)
+nueve = Controls.AddButton("9", 165, 400)
+del = Controls.AddButton("DEL", 225, 400)
+ac = Controls.AddButton("AC", 285, 400)
+
+cuatro = Controls.AddButton("4", 45, 455)
+cinco = Controls.AddButton("5", 105, 455)
+seis = Controls.AddButton("6", 165, 455)
+mult = Controls.AddButton("x", 225, 455)
+div = Controls.AddButton("÷", 285, 455)
+
+uno = Controls.AddButton("1", 45, 510)
+dos = Controls.AddButton("2", 105, 510)
+tres = Controls.AddButton("3", 165, 510)
+mas = Controls.AddButton("+", 225, 510)
+resta = Controls.AddButton("-", 285, 510)
+
+cero = Controls.AddButton("0", 45, 600)
+punto = Controls.AddButton(".", 105, 600)
+exp = Controls.AddButton("EXP", 165, 600)
+ans = Controls.AddButton("Ans", 225, 600)
+igual = Controls.AddButton("=", 300, 600)
+
+
+Controls.ButtonClicked = boton
+
+Sub boton
+  ultimo_boton = Controls.LastClickedButton
+  If ultimo_boton = uno Then
+    boton1()
+  ElseIf ultimo_boton = dos Then
+    boton2()
+  ElseIf ultimo_boton = tres Then
+    boton3()
+  ElseIf ultimo_boton = cuatro Then
+    boton4()
+  ElseIf ultimo_boton = cinco Then
+    boton5()
+  ElseIf ultimo_boton = seis Then
+    boton6()
+  ElseIf ultimo_boton = siete Then
+    boton7()
+  ElseIf ultimo_boton = ocho Then
+    boton8()
+  ElseIf ultimo_boton = nueve Then
+    boton9()
+  ElseIf ultimo_boton = cero Then
+    boton0()
+  ElseIf ultimo_boton = ac Then 
+    botonlimpiar()
+    ElseIf ultimo_boton = sin Then
+    botonsin()
+  ElseIf ultimo_boton = cos Then
+    botoncos()
+  ElseIf ultimo_boton = tan Then
+    botontan()
+  ElseIf ultimo_boton = log Then
+    botonlog()
+  ElseIf ultimo_boton = ln Then
+    botonln()
+  ElseIf ultimo_boton = raiz Then
+    botonraiz()
+  ElseIf ultimo_boton = x2 Then
+    botonx2()
+  ElseIf ultimo_boton = xy Then
+    botonxy()
+  ElseIf ultimo_boton = paréntesisI Then
+    botonPI()
+  ElseIf ultimo_boton = paréntesisD Then
+    botonPD()
+  ElseIf ultimo_boton = mmas Then
+    botonMmas()
+  ElseIf ultimo_boton = coma Then
+    botonComa()
+  ElseIf ultimo_boton = hyp Then
+    botonHyp()
+  EndIf
+EndSub
+
+Sub boton1
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "1"))
+EndSub
+Sub boton2
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "2"))
+EndSub
+Sub boton3
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "3"))
+EndSub
+Sub boton4
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "4"))
+EndSub
+Sub boton5
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "5"))
+EndSub
+Sub boton6
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "6"))
+EndSub
+Sub boton7
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "7"))
+EndSub
+Sub boton8 
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "8"))
+EndSub
+Sub boton9
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "9"))
+EndSub
+Sub boton0
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "0"))
+EndSub
+Sub botonlimpiar
+  Controls.SetTextBoxText(caja, "")
+  EndSub
+
+Sub botonsin
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "sin("))
+EndSub
+
+Sub botoncos
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "cos("))
+EndSub
+
+Sub botontan
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "tan("))
+EndSub
+
+Sub botonlog
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "log("))
+EndSub
+
+Sub botonln
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "ln("))
+EndSub
+
+Sub botonraiz
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "√("))
+EndSub
+
+Sub botonx2
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "²"))
+EndSub
+
+Sub botonxy
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "^"))
+EndSub
+
+Sub botonPI
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "("))
+EndSub
+
+Sub botonPD
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), ")"))
+EndSub
+
+Sub botonMmas
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "M+"))
+EndSub
+
+Sub botonComa
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), ","))
+EndSub
+
+Sub botonHyp
+  Controls.SetTextBoxText(caja, Text.Append(Controls.GetTextBoxText(caja), "hyp "))
+EndSub
